@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sameer Banstola — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,700;0,800;1,700&family=Noto+Serif+JP:wght@600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="loader"><svg viewBox="0 0 100 100"><path d="M50 4 L92 96 H74 L66 76 H34 L26 96 H8 Z M42 60 H58 L50 36 Z" fill="#000" fill-rule="evenodd"/></svg></div>
+<div id="cur-ring"></div><div id="cur-dot"></div>
+
+<header id="top">
+  <a class="logo" href="#hero" aria-label="Home"><svg viewBox="0 0 100 100"><path d="M50 4 L92 96 H74 L66 76 H34 L26 96 H8 Z M42 60 H58 L50 36 Z" fill="#fff" fill-rule="evenodd"/></svg></a>
+  <nav id="nav">
+    <a href="#hero" class="on" data-i="n_home">Home</a><a href="#about" data-i="n_about">About</a><a href="#education" data-i="n_edu">Education</a><a href="#skill" data-i="n_skills">Skills</a>
+    <a href="#work" data-i="n_projects">Projects</a><a href="#gallery" data-i="n_gallery">Hobbies</a>
+  </nav>
+  <div class="right">
+    <a class="cta" href="#contact"><span data-i="contact">Contact me</span> ↗</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section id="hero" class="light">
+  <div class="tag"><span data-i="h1">Fullstack developer</span> <span class="g" data-i="h2">crafting modern web from frontends to servers,</span> <span data-i="h3">clean on display, solid at core.</span></div>
+  <div class="kanji"><div>領域展開</div><div>無量空処</div></div>
+  <div id="fig"></div>
+  <div class="name ghost" id="ghostname" aria-hidden="true"></div>
+  <div class="name" id="bigname">SAMEER</div>
+  <div class="veil" id="veil"></div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="dark">
+  <div class="fit">
+    <div class="ab2">
+      <div class="ab-ghost" aria-hidden="true">ABOUT</div>
+      <div class="ab-top">
+        <div class="ab-r">
+          <h2 id="t1"><span id="t1a"></span><em class="grad" id="t1b"></em></h2>
+          <p id="t2"></p>
+          <div class="ab-bio" id="bio"></div>
+        </div>
+        <div class="ab-photo-wrap" id="abWrap">
+          <div class="ab-photo" id="abPhoto"></div>
+        </div>
+      </div>
+      <div class="ab-card" id="abCard"></div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="light">
+  <div class="fit">
+    <div class="edu">
+      <div class="edu-l">
+        <h2 class="t"><span>Education</span> <em class="grad">Journey</em></h2>
+        <p class="sub">The learning path that built my foundation in design, code, and engineering.</p>
+        <div class="edu-tabs" id="eduTabs"></div>
+      </div>
+      <div class="edu-r" id="eduCard">
+        <div class="edu-glow"></div>
+        <div class="edu-year" id="eduYear"></div>
+        <div class="edu-body" id="eduBody"></div>
+        <div class="edu-prog" id="eduProg"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skill" class="light">
+  <div class="fit">
+    <div class="sk-wrap">
+      <div class="sk-main">
+        <div class="sk-left">
+          <div class="eyebrow">TECHNICAL SKILLS</div>
+          <h2 class="t"><span>Skills I’m</span> <em class="grad">building</em></h2>
+          <p class="sub">An IT student developing practical skills through coursework, personal projects and independent learning.</p>
+          <div class="sk-legend">
+            <div><span class="lv" data-l="1"><i></i><i></i><i></i>Beginner</span><small>Learning the basics</small></div>
+            <div><span class="lv" data-l="2"><i></i><i></i><i></i>Familiar</span><small>Understand it and have used it</small></div>
+            <div><span class="lv" data-l="3"><i></i><i></i><i></i>Practising</span><small>Using it regularly in my coursework</small></div>
+          </div>
+        </div>
+        <div class="sk-cols" id="skCols"></div>
+      </div>
+      <div class="sk-ex">
+        <div class="exl"><i></i>Currently exploring</div>
+        <div class="exm"><div class="ext" id="skEx"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="work" class="dark">
+  <div class="fit">
+  <div class="pj-top"><div><div class="eyebrow">SELECTED WORK · <span id="pjCount">0</span> PROJECTS</div><h2 class="t"><span data-i="p_t">My Latest</span> <em class="grad">Projects</em></h2></div>
+    <div class="pj-tools"><span class="pj-hint">Hover or tap a project</span><button class="pj-addbtn" id="pjAddBtn" type="button">Add project <s>+</s></button></div></div>
+  <div class="pj-row" id="projects"></div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="light">
+  <div class="fit">
+    <div class="hb">
+      <div class="hb-head">
+        <div>
+          <div class="eyebrow" id="hbEye"></div>
+          <h2 class="t"><span>My</span> <em class="grad">Hobbies</em></h2>
+          <p class="sub" id="hbDesc"></p>
+        </div>
+        <button class="hb-rand" id="hbRand" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path d="M8.5 8.5h.01M15.5 8.5h.01M12 12h.01M8.5 15.5h.01M15.5 15.5h.01"/></svg>Random pick</button>
+      </div>
+      <div class="hb-stage" id="hbStage"><div class="hb-line"></div></div>
+      <div class="hb-info" id="hbInfo"></div>
+      <div class="hb-nav"><button id="hbPrev" type="button" aria-label="Previous movie">‹</button><button id="hbNext" type="button" aria-label="Next movie">›</button></div>
+    </div>
+  </div>
+  <div class="owl-wrap">
+    <div class="owl-bubble" id="owlBubble" role="status"></div>
+    <button class="owl" id="owl" type="button" aria-label="Owl: click for a movie clue"><img class="o1" alt="" draggable="false" src="assets/images/owl.webp"><img class="o2" alt="" draggable="false" src="assets/images/owl-open.webp"></button>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="dark">
+  <div class="fit">
+  <div class="ct">
+    <div class="ct-l">
+      <div class="ct-top ct-rv" style="--i:0"><span class="eyebrow">CONTACT</span><span class="ct-status"><i></i><span id="ctStatus"></span></span></div>
+      <h2 class="ct-h"><span class="ln"><span>Let’s build</span></span><span class="ln"><span style="transition-delay:.12s">something <em class="grad">together.</em></span></span></h2>
+      <p class="ct-sub ct-rv" style="--i:2" id="ctSub"></p>
+      <div class="cmp ct-rv" style="--i:3">
+        <div class="cmp-h">What would you like to talk about?</div>
+        <div class="cmp-chips" id="cmpChips"></div>
+        <input id="cmpName" type="text" placeholder="Your name" autocomplete="off">
+        <textarea id="cmpMsg" rows="2" placeholder="Write a few lines…"></textarea>
+        <div class="cmp-act"><a class="cmp-send mag" id="cmpSend" href="#">Send message <span>↗</span></a><button class="cmp-copy mag" id="cmpCopy" type="button">Copy email</button></div>
+      </div>
+    </div>
+    <div class="ct-r ct-rv" style="--i:2">
+      <i class="sp" style="left:8%;top:12%;--d:0s"></i><i class="sp" style="left:88%;top:20%;--d:1.2s"></i><i class="sp" style="left:16%;top:56%;--d:2.1s"></i><i class="sp" style="left:80%;top:62%;--d:.6s"></i><i class="sp" style="left:50%;top:6%;--d:1.8s"></i>
+      <div class="stage" id="stage">
+        <i class="rg"></i><i class="rg" style="animation-delay:2s"></i><i class="rg" style="animation-delay:4s"></i>
+      <div class="loot-layer" id="loot"></div>
+      <div class="chest" id="chest" role="button" tabindex="0" aria-label="Treasure chest: double-click to reveal my contacts">
+        <img class="cc" alt="" draggable="false" src="assets/images/chest-closed.png"><img class="co" alt="" draggable="false" src="assets/images/chest-open.png">
+      </div>
+    </div>
+      <div class="hint" id="hint" hidden></div>
+    </div>
+  </div>
+  <div class="copy"><span>© 2026 Sameer Banstola — All rights reserved</span><a href="#hero">Back to top ↑</a><span>Built with React &amp; Tailwind CSS</span></div>
+  </div>
+</section>
+
+<!-- FINALE: my name -->
+<section id="finale" class="dark"><div class="fn-glow"></div><div class="fn-sparks" id="fnSparks"></div><div class="fn-wrap"><div class="big" id="bigEnd">SAMEER</div><div class="fn-line"></div><div class="fn-cap" id="fnCap"></div></div></section>
+
+<div id="pager"><div class="count"><b id="pn">01</b><span>/08</span><i></i></div><div id="dots" aria-label="Slides"></div></div>
+
+<div class="toast" id="toast" role="status"></div>
+<script src="js/script.js"></script>
+</body>
+</html>
