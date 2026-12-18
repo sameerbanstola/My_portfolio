@@ -1,19 +1,20 @@
 # Sameer Banstola — Portfolio
 
-Personal portfolio website split into separate HTML, CSS, JavaScript, and image assets.
+A personal portfolio website built with HTML, CSS, and JavaScript.
 
 ## Project structure
 
-```text
-My_portfolio/
-├── assets/
-│   └── images/       # 117 extracted images
-├── css/
-│   └── style.css
-├── js/
-│   └── script.js
-├── index.html
-└── README.md
-```
+- `index.html` — page markup
+- `css/style.css` — styles
+- `js/script.js` — interactions and behavior
+- `assets/images/` — images extracted from the original HTML
 
-Open `index.html` in a browser, or enable GitHub Pages from the repository settings. Keep the folder structure unchanged so image, CSS, and JavaScript paths continue to work.
+## Run locally
+
+Open `index.html` in a browser. For best results, use a local static server.
+
+## Deploy with GitHub Pages
+
+1. Create a GitHub repository and upload the contents of this folder.
+2. In the repository, open **Settings → Pages**.
+3. Select the deployment branch (usually `main`) and root (`/`), then save.

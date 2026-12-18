@@ -203,8 +203,32 @@ const slideHooks=[],onSlide=fn=>slideHooks.push(fn);   // features subscribe: fn
 /* loader */
 function splitTag(){let k=0;$$('.tag>span').forEach(sp=>{const ws=sp.textContent.trim().split(/\s+/);sp.innerHTML=ws.map(w=>`<span class="w"><span style="transition-delay:${(3.2+(k++)*.07).toFixed(2)}s">${w}</span></span>`).join(' ')})}
 splitTag();
+/* intro: every letter of SAMEER shuffles through other letters, runes and symbols before it locks in (TVA-style) */
+(function(){
+  const sp=[...document.querySelectorAll('#loader .ld-name span')];if(!sp.length)return;
+  const word='SAMEER',pool='ᚠᚢᚦᚨᚱᚲᚷᚹᚺᚾᛁᛃᛇᛈᛉᛊᛏᛒᛖᛗᛚᛜᛞᛟΔΩΞΣ#&§ØЖ◇',lat='SAMERLOKITVBCDFGHJNPQUWXYZ',lock=[650,830,1010,1190,1370,1550],t0=performance.now();
+  let last=0;
+  const r=a=>a[Math.floor(Math.random()*a.length)];
+  function tick(now){
+    const e=now-t0;let done=true;
+    sp.forEach((el,i)=>{
+      if(el.dataset.l==='1')return;
+      if(e>=lock[i]){el.dataset.l='1';el.textContent=word[i];el.classList.add('ok','gl');el.style.setProperty('--gx','2px');el.style.setProperty('--gy','0px');setTimeout(()=>el.classList.remove('gl'),110);return}
+      done=false;
+      if(now-last>62){
+        el.textContent=Math.random()<.3?r(lat):r(pool);
+        const g=Math.random()<.55;el.classList.toggle('gl',g);
+        if(g){el.style.setProperty('--gx',(Math.random()*6-3).toFixed(1)+'px');el.style.setProperty('--gy',(Math.random()*4-2).toFixed(1)+'px')}
+      }
+    });
+    if(now-last>62)last=now;
+    if(!done)requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+})();
+
 /* loader, then the first slide starts */
-addEventListener('load',()=>{setTimeout(()=>$('#loader').classList.add('out'),1500);setTimeout(()=>{document.body.classList.add('go');window.startSlides&&startSlides()},1900)});
+addEventListener('load',()=>{setTimeout(()=>$('#loader').classList.add('out'),2050);setTimeout(()=>{document.body.classList.add('go');window.startSlides&&startSlides()},2450)});
 
 /* hero figure (original placeholder; swap with CONFIG.heroImage) */
 (function(){
