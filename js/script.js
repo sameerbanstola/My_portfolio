@@ -1,7 +1,7 @@
 /* your photos and the two pop-up stickers (files in assets/images/) */
-const SITE_IMG={"hero": "assets/images/hero.webp", "about": "assets/images/about.jpg", "cupcake": "assets/images/cupcake.webp", "cloud": "assets/images/cloud.webp", "hero2": "assets/images/hero2.webp", "mountain": "assets/images/mountain.jpg", "lips": "assets/images/lips.webp", "owl": "assets/images/owl.webp", "owl_open": "assets/images/owl-open.webp"};
+const SITE_IMG={"hero": "assets/images/image-001.webp", "about": "assets/images/image-001.jpg", "cupcake": "assets/images/image-002.webp", "cloud": "assets/images/image-003.webp", "hero2": "assets/images/image-004.webp", "mountain": "assets/images/image-002.jpg", "lips": "assets/images/image-005.webp", "owl": "assets/images/image-006.webp", "owl_open": "assets/images/image-007.webp"};
 /* movie poster images (embedded). The Hobbies list below refers to them by title. */
-const POSTERS={"The Devil Wears Prada": "assets/images/the-devil-wears-prada.webp", "The Croods": "assets/images/the-croods.webp", "Gravity Falls": "assets/images/gravity-falls.webp", "The Incredibles": "assets/images/the-incredibles.webp", "How to Lose a Guy in 10 Days": "assets/images/how-to-lose-a-guy-in-10-days.webp", "Dororo": "assets/images/dororo.webp", "Your Name": "assets/images/your-name.webp", "Invincible": "assets/images/invincible.webp", "BEEF": "assets/images/beef.webp", "Men in Black": "assets/images/men-in-black.webp", "Attack on Titan": "assets/images/attack-on-titan.webp", "How to Train Your Dragon: The Hidden World": "assets/images/how-to-train-your-dragon-the-hidden-world.webp", "The Proposal": "assets/images/the-proposal.webp", "Unthinkable": "assets/images/unthinkable.webp", "Jurassic World": "assets/images/jurassic-world.webp", "Free Guy": "assets/images/free-guy.webp", "Anora": "assets/images/anora.webp", "Cyberpunk: Edgerunners": "assets/images/cyberpunk-edgerunners.webp", "Supernatural": "assets/images/supernatural.webp", "A Whisker Away": "assets/images/a-whisker-away.webp", "Alita: Battle Angel": "assets/images/alita-battle-angel.webp", "Your Lie in April": "assets/images/your-lie-in-april.webp", "Rush": "assets/images/rush.webp", "Steins;Gate": "assets/images/steins-gate.webp", "Fifty Shades of Grey": "assets/images/fifty-shades-of-grey.webp", "F1": "assets/images/f1.webp", "The Matrix": "assets/images/the-matrix.webp", "Moon Knight": "assets/images/moon-knight.webp", "Me Before You": "assets/images/me-before-you.webp", "Forrest Gump": "assets/images/forrest-gump.webp", "The Lorax": "assets/images/the-lorax.webp", "Horimiya": "assets/images/horimiya.webp", "The Fast and the Furious": "assets/images/the-fast-and-the-furious.webp", "WandaVision": "assets/images/wandavision.webp", "Avengers: Doomsday": "assets/images/avengers-doomsday.webp", "A Silent Voice": "assets/images/a-silent-voice.webp", "The Boys": "assets/images/the-boys.webp", "Harry Potter and the Sorcerer’s Stone": "assets/images/harry-potter-and-the-sorcerers-stone.webp", "Dragon Ball": "assets/images/dragon-ball.webp", "Just Go with It": "assets/images/just-go-with-it.webp", "Loki": "assets/images/loki.webp", "Crazy, Stupid, Love": "assets/images/crazy-stupid-love.webp", "Pirates of the Caribbean: The Curse of the Black Pearl": "assets/images/pirates-of-the-caribbean-the-curse-of-the-black-pearl.webp", "Sex Education": "assets/images/sex-education.webp", "Another": "assets/images/another.webp", "Top Gun: Maverick": "assets/images/top-gun-maverick.webp", "The Last of Us": "assets/images/the-last-of-us.webp", "Golden Time": "assets/images/golden-time.webp", "Dark": "assets/images/dark.webp", "Friends": "assets/images/friends.webp", "Dr. Stone": "assets/images/dr-stone.webp", "Princess Mononoke": "assets/images/princess-mononoke.webp", "Frankenstein": "assets/images/frankenstein.webp", "Howl’s Moving Castle": "assets/images/howls-moving-castle.webp", "Final Destination": "assets/images/final-destination.webp", "Family Guy": "assets/images/family-guy.webp", "Darling in the FranXX": "assets/images/darling-in-the-franxx.webp", "Ben 10: Alien Force": "assets/images/ben-10-alien-force.webp", "Kaguya-sama: Love Is War": "assets/images/kaguya-sama-love-is-war.webp", "Teenage Mutant Ninja Turtles": "assets/images/teenage-mutant-ninja-turtles.webp", "10 Things I Hate About You": "assets/images/10-things-i-hate-about-you.webp", "The Quintessential Quintuplets": "assets/images/the-quintessential-quintuplets.webp", "Sinners": "assets/images/sinners.webp", "It Chapter Two": "assets/images/it-chapter-two.webp", "Interstellar": "assets/images/interstellar.webp", "Stranger Things": "assets/images/stranger-things.webp", "The Apothecary Diaries": "assets/images/the-apothecary-diaries.webp", "The Avengers": "assets/images/the-avengers.webp", "Wreck-It Ralph": "assets/images/wreck-it-ralph.webp", "I Want to Eat Your Pancreas": "assets/images/i-want-to-eat-your-pancreas.webp", "Code Geass: Lelouch of the Rebellion": "assets/images/code-geass-lelouch-of-the-rebellion.webp", "Kung Fu Hustle": "assets/images/kung-fu-hustle.webp", "Breaking Bad": "assets/images/breaking-bad.webp", "Blue Box": "assets/images/blue-box.webp", "Oshi no Ko": "assets/images/oshi-no-ko.webp", "Rise of the Guardians": "assets/images/rise-of-the-guardians.webp", "Spider-Man: Brand New Day": "assets/images/spider-man-brand-new-day.webp", "Bullet Train": "assets/images/bullet-train.webp", "Demon Slayer": "assets/images/demon-slayer.webp", "Gen V": "assets/images/gen-v.webp", "Evil Dead Burn": "assets/images/evil-dead-burn.webp", "Cars": "assets/images/cars.webp", "I Swear": "assets/images/i-swear.webp", "White Chicks": "assets/images/white-chicks.webp", "The Bear": "assets/images/the-bear.webp", "Peacemaker": "assets/images/peacemaker.webp", "Jumanji": "assets/images/jumanji.webp", "Materialists": "assets/images/materialists.webp", "The Hangover": "assets/images/the-hangover.webp", "Carry-On": "assets/images/carry-on.webp", "Kung Fu Panda": "assets/images/kung-fu-panda.webp", "Ready Player One": "assets/images/ready-player-one.webp", "Fight Club": "assets/images/fight-club.webp", "Naruto": "assets/images/naruto.webp", "Tokyo Ghoul": "assets/images/tokyo-ghoul.webp", "The Boy and the Heron": "assets/images/the-boy-and-the-heron.webp", "Arcane": "assets/images/arcane.webp", "Spider-Man: Across the Spider-Verse": "assets/images/spider-man-across-the-spider-verse.webp"};
+const POSTERS={"The Devil Wears Prada": "assets/images/image-008.webp", "The Croods": "assets/images/image-009.webp", "Gravity Falls": "assets/images/image-010.webp", "The Incredibles": "assets/images/image-011.webp", "How to Lose a Guy in 10 Days": "assets/images/image-012.webp", "Dororo": "assets/images/image-013.webp", "Your Name": "assets/images/image-014.webp", "Invincible": "assets/images/image-015.webp", "BEEF": "assets/images/image-016.webp", "Men in Black": "assets/images/image-017.webp", "Attack on Titan": "assets/images/image-018.webp", "How to Train Your Dragon: The Hidden World": "assets/images/image-019.webp", "The Proposal": "assets/images/image-020.webp", "Unthinkable": "assets/images/image-021.webp", "Jurassic World": "assets/images/image-022.webp", "Free Guy": "assets/images/image-023.webp", "Anora": "assets/images/image-024.webp", "Cyberpunk: Edgerunners": "assets/images/image-025.webp", "Supernatural": "assets/images/image-026.webp", "A Whisker Away": "assets/images/image-027.webp", "Alita: Battle Angel": "assets/images/image-028.webp", "Your Lie in April": "assets/images/image-029.webp", "Rush": "assets/images/image-030.webp", "Steins;Gate": "assets/images/image-031.webp", "Fifty Shades of Grey": "assets/images/image-032.webp", "F1": "assets/images/image-033.webp", "The Matrix": "assets/images/image-034.webp", "Moon Knight": "assets/images/image-035.webp", "Me Before You": "assets/images/image-036.webp", "Forrest Gump": "assets/images/image-037.webp", "The Lorax": "assets/images/image-038.webp", "Horimiya": "assets/images/image-039.webp", "The Fast and the Furious": "assets/images/image-040.webp", "WandaVision": "assets/images/image-041.webp", "Avengers: Doomsday": "assets/images/image-042.webp", "A Silent Voice": "assets/images/image-043.webp", "The Boys": "assets/images/image-044.webp", "Harry Potter and the Sorcerer’s Stone": "assets/images/image-045.webp", "Dragon Ball": "assets/images/image-046.webp", "Just Go with It": "assets/images/image-047.webp", "Loki": "assets/images/image-048.webp", "Crazy, Stupid, Love": "assets/images/image-049.webp", "Pirates of the Caribbean: The Curse of the Black Pearl": "assets/images/image-050.webp", "Sex Education": "assets/images/image-051.webp", "Another": "assets/images/image-052.webp", "Top Gun: Maverick": "assets/images/image-053.webp", "The Last of Us": "assets/images/image-054.webp", "Golden Time": "assets/images/image-055.webp", "Dark": "assets/images/image-056.webp", "Friends": "assets/images/image-057.webp", "Dr. Stone": "assets/images/image-058.webp", "Princess Mononoke": "assets/images/image-059.webp", "Frankenstein": "assets/images/image-060.webp", "Howl’s Moving Castle": "assets/images/image-061.webp", "Final Destination": "assets/images/image-062.webp", "Family Guy": "assets/images/image-063.webp", "Darling in the FranXX": "assets/images/image-064.webp", "Ben 10: Alien Force": "assets/images/image-065.webp", "Kaguya-sama: Love Is War": "assets/images/image-066.webp", "Teenage Mutant Ninja Turtles": "assets/images/image-067.webp", "10 Things I Hate About You": "assets/images/image-068.webp", "The Quintessential Quintuplets": "assets/images/image-069.webp", "Sinners": "assets/images/image-070.webp", "It Chapter Two": "assets/images/image-071.webp", "Interstellar": "assets/images/image-072.webp", "Stranger Things": "assets/images/image-073.webp", "The Apothecary Diaries": "assets/images/image-074.webp", "The Avengers": "assets/images/image-075.webp", "Wreck-It Ralph": "assets/images/image-076.webp", "I Want to Eat Your Pancreas": "assets/images/image-077.webp", "Code Geass: Lelouch of the Rebellion": "assets/images/image-078.webp", "Kung Fu Hustle": "assets/images/image-079.webp", "Breaking Bad": "assets/images/image-080.webp", "Blue Box": "assets/images/image-081.webp", "Oshi no Ko": "assets/images/image-082.webp", "Rise of the Guardians": "assets/images/image-083.webp", "Spider-Man: Brand New Day": "assets/images/image-084.webp", "Bullet Train": "assets/images/image-085.webp", "Demon Slayer": "assets/images/image-086.webp", "Gen V": "assets/images/image-087.webp", "Evil Dead Burn": "assets/images/image-088.webp", "Cars": "assets/images/image-089.webp", "I Swear": "assets/images/image-090.webp", "White Chicks": "assets/images/image-091.webp", "The Bear": "assets/images/image-092.webp", "Peacemaker": "assets/images/image-093.webp", "Jumanji": "assets/images/image-094.webp", "Materialists": "assets/images/image-095.webp", "The Hangover": "assets/images/image-096.webp", "Carry-On": "assets/images/image-097.webp", "Kung Fu Panda": "assets/images/image-098.webp", "Ready Player One": "assets/images/image-099.webp", "Fight Club": "assets/images/image-100.webp", "Naruto": "assets/images/image-101.webp", "Tokyo Ghoul": "assets/images/image-102.webp", "The Boy and the Heron": "assets/images/image-103.webp", "Arcane": "assets/images/image-104.webp", "Spider-Man: Across the Spider-Verse": "assets/images/image-105.webp"};
 
 
 /* ====== EASY EDIT ZONE ====== */
@@ -316,6 +316,18 @@ const movies=(function(){
   const stage=$('#hbStage'),info=$('#hbInfo'),rand=$('#hbRand'),line=$('.hb-line',stage);
   const L=HOBBY.movies,N=L.length;
   $('#hbEye').textContent=HOBBY.eyebrow;$('#hbDesc').textContent=HOBBY.desc;
+  /* shimmer text: each line of the description shimmers at its own time, with a long pause between sweeps */
+  (function(el){
+    const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;'),txt=String(HOBBY.desc);
+    const build=()=>{
+      el.innerHTML=txt.split(' ').map(w=>'<span class="w1">'+esc(w)+'</span>').join(' ');
+      const rows=[];let top=null;
+      $$('.w1',el).forEach(w=>{if(top===null||Math.abs(w.offsetTop-top)>4){rows.push([]);top=w.offsetTop}rows[rows.length-1].push(w.textContent)});
+      el.innerHTML=rows.map((r,i)=>'<span class="sl" style="animation-delay:'+(i*2.8)+'s">'+esc(r.join(' '))+'</span>').join('');
+    };
+    build();let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(build,200)});
+    if(document.fonts&&document.fonts.ready)document.fonts.ready.then(build);
+  })($('#hbDesc'));
   if(!N){return{step(){},wheel(){},drag(){}}}
   const PAL=['linear-gradient(160deg,#6a5cf5,#9fc2ff)','linear-gradient(160deg,#2b1d1a,#a8453a 55%,#e8b24a)','linear-gradient(160deg,#0c3fd0,#18b7d8)','linear-gradient(160deg,#f08a3c,#a233d6 50%,#18b7d8)','linear-gradient(160deg,#16213e,#4b6a96)','linear-gradient(160deg,#1b1b1f,#6d4aa8)','linear-gradient(160deg,#0f5c4d,#7ad6a6)','linear-gradient(160deg,#7a1f3d,#f2788f)'];
   let pos=0,target=0,prevPos=0,spin=null,shown=-1,lastTick=0,dragging=false,lastDrag=0;
@@ -393,11 +405,16 @@ const movies=(function(){
   tabs.innerHTML=EDU.map((e,i)=>`<button class="etab"><span class="n">0${i+1}</span><span><b>${e.title}</b><small>${e.school}</small></span><span class="ar">→</span></button>`).join('');
   prog.innerHTML=EDU.map(()=>'<i></i>').join('');
   const tb=$$('.etab',tabs),pb=$$('i',prog);let cur=-1;
+  let skT;
   function sel(i){
     if(i===cur)return;cur=i;const e=EDU[i];
     tb.forEach((b,k)=>b.classList.toggle('on',k===i));pb.forEach((p,k)=>p.classList.toggle('on',k<=i));
     yr.textContent=e.big||e.years.split(/\s*—\s*/)[0];yr.style.fontSize=(e.big||'').length>5?'6.5vw':'';yr.style.animation='none';void yr.offsetWidth;yr.style.animation='';
-    body.innerHTML=`<span class="st" style="--k:0"><i class="${e.status==='Ongoing'?'live':''}"></i>${e.status}</span><span class="yrs" style="--k:1">${e.years}</span><h3 style="--k:2">${e.title}</h3><div class="sc" style="--k:3"><em class="grad">${e.school}</em></div><p style="--k:4">${e.desc}</p><div class="tg" style="--k:5">${e.tags.map(t=>'<span>'+t+'</span>').join('')}</div>${e.url?`<a class="lk" style="--k:6" href="${e.url}" target="_blank" rel="noopener">Visit website ↗</a>`:''}`;
+    const html=`<span class="st" style="--k:0"><i class="${e.status==='Ongoing'?'live':''}"></i>${e.status}</span><span class="yrs" style="--k:1">${e.years}</span><h3 style="--k:2">${e.title}</h3><div class="sc" style="--k:3"><em class="grad">${e.school}</em></div><p style="--k:4">${e.desc}</p><div class="tg" style="--k:5">${e.tags.map(t=>'<span>'+t+'</span>').join('')}</div>${e.url?`<a class="lk" style="--k:6" href="${e.url}" target="_blank" rel="noopener">Visit website ↗</a>`:''}`;
+    /* skeleton handoff: grey shimmering placeholders first, then they hand off to the real details */
+    const sk='<div class="eskel" style="--k:0"><i style="width:118px;height:28px;border-radius:99px"></i><i style="width:90px;height:12px"></i><i style="width:78%;height:36px"></i><i style="width:46%;height:16px"></i><i style="width:92%;height:12px"></i><i style="width:84%;height:12px"></i><i style="width:60%;height:12px"></i><div style="display:flex;gap:8px"><i style="width:60px;height:28px;border-radius:99px"></i><i style="width:76px;height:28px;border-radius:99px"></i><i style="width:54px;height:28px;border-radius:99px"></i></div></div>';
+    clearTimeout(skT);body.innerHTML=sk;
+    skT=setTimeout(()=>{const w=body.firstElementChild;if(w)w.classList.add('out');skT=setTimeout(()=>{body.innerHTML=html},170)},430);
   }
   tb.forEach((b,i)=>{b.addEventListener('mouseenter',()=>sel(i));b.addEventListener('click',()=>sel(i))});
   card.addEventListener('mousemove',e=>{
@@ -412,8 +429,31 @@ const movies=(function(){
 
 /* menu: highlight and colour follow the current slide */
 const links=$$('#nav a');
+/* Contact me dropdown: one entry per contact link, sized to morph out of the button */
+const ctaw=$('#ctaw'),ctaM=$('#ctaMenu');
+const CTA_IC={ig:'<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></svg>',in:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>',gh:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>',mail:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="m22 6-10 7L2 6"/></svg>'};
+ctaM.innerHTML=CONFIG.contacts.map((c,i)=>`<a class="cm" aria-label="${c.label}" title="${c.label}" style="--i:${i}" href="${c.url}"${/^mailto:/.test(c.url)?'':' target="_blank" rel="noopener"'}>${CTA_IC[c.type]||CTA_IC.mail}</a>`).join('');
+const sizeCta=()=>{const b=$('.cta');ctaw.style.setProperty('--bw',b.offsetWidth+'px');ctaw.style.setProperty('--bh',b.offsetHeight+'px')};
+sizeCta();addEventListener('resize',sizeCta);
+/* a click goes to Contact and closes the menu until the mouse leaves; hovering again re-opens it */
+ctaw.querySelector('.cta').addEventListener('click',()=>{ctaw.classList.add('shut');document.activeElement&&document.activeElement.blur&&document.activeElement.blur()});
+ctaw.addEventListener('mouseleave',()=>ctaw.classList.remove('shut'));if(document.fonts&&document.fonts.ready)document.fonts.ready.then(sizeCta);
+/* sliding pill: the highlight glides from one menu link to the next */
+const navEl=$('#nav'),pill=document.createElement('span');pill.id='navPill';navEl.prepend(pill);navEl.classList.add('glide');
+let pillCur=0,pillFirst=true;
+function movePill(c){
+  pillCur=c;const a=links[c];
+  if(!a){pill.style.opacity='0';return}
+  if(pillFirst){pill.style.transition='none'}
+  pill.style.left=a.offsetLeft+'px';pill.style.width=a.offsetWidth+'px';pill.style.opacity='1';
+  if(pillFirst){pill.offsetWidth;pill.style.transition='';pillFirst=false}
+}
+window.addEventListener('resize',()=>{pillFirst=true;movePill(pillCur)});
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{pillFirst=true;movePill(pillCur)});
 onSlide(cur=>{
   links.forEach((a,k)=>a.classList.toggle('on',k===cur));
+  movePill(cur);
+  const cta=$('.cta');if(cta){cta.classList.toggle('on',SL[cur]==='contact');ctaw.classList.toggle('live',SL[cur]==='contact')}
   document.body.dataset.nav=$('#'+SL[cur]).classList.contains('dark')?'dark':'light';
 });
 
@@ -522,6 +562,32 @@ aboutBuild();
     $$('.mag',sec).forEach(m=>{const r=m.getBoundingClientRect(),dx=e.clientX-(r.left+r.width/2),dy=e.clientY-(r.top+r.height/2);m.style.translate=Math.hypot(dx,dy)<110?`${(dx*.22).toFixed(1)}px ${(dy*.3).toFixed(1)}px`:'0 0'});
   });
   sec.addEventListener('mouseleave',()=>$$('.mag',sec).forEach(m=>m.style.translate='0 0'));
+})();
+
+/* contact: flip the message card over to my business card */
+(function(){
+  const box=$('.cmp-flip'),bc=$('#bcard');if(!box||!bc)return;
+  const ini=CONFIG.fullName.split(' ').map(w=>w[0]).join('').slice(0,2).toUpperCase();
+  const rows=CONFIG.contacts.map(c=>`<li><a href="${c.url}"${/^mailto:/.test(c.url)?'':' target="_blank" rel="noopener"'}>${CTA_IC[c.type]||CTA_IC.mail}<span>${c.handle}</span></a></li>`).join('');
+  bc.innerHTML=`<div class="bc-top"><div class="bc-logo" id="bcLogo">${ini}</div><div class="bc-id"><b>${CONFIG.fullName}</b><span>Fullstack developer</span></div><button type="button" class="flipbtn" data-flip>Flip back ↻</button></div><ul class="bc-list">${rows}</ul><div class="bc-foot"><span>${CONFIG.status}</span><span>${new Date().getFullYear()}</span></div>`;
+  box.addEventListener('click',e=>{if(e.target.closest('[data-flip]'))box.classList.toggle('flipped')});
+  onSlide(c=>{if(SL[c]!=='contact')box.classList.remove('flipped')});
+})();
+
+/* contact: the arrow in the bottom-right corner is a "next page" button: it moves to the next slide */
+(function(){
+  const b=$('#tbcBtn');if(!b)return;
+  b.addEventListener('click',()=>{dispatchEvent(new KeyboardEvent('keydown',{key:'ArrowDown',bubbles:true}));b.blur()});
+})();
+
+/* hidden signature (Easter egg): triple-click the © in the Contact footer to reveal the owl mark */
+(function(){
+  const mk=$('#crMark'),seal=$('#seal');if(!mk||!seal)return;
+  let n=0,t;const close=()=>seal.classList.remove('on');
+  mk.addEventListener('click',()=>{n++;clearTimeout(t);t=setTimeout(()=>n=0,1400);if(n>=3){n=0;seal.classList.add('on')}});
+  seal.addEventListener('click',close);
+  addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+  onSlide(c=>{if(SL[c]!=='contact')close()});
 })();
 
 /* contact: treasure chest (double-click / double-tap to open) */
@@ -777,6 +843,15 @@ onDouble($('#fig'),(x,y)=>{const back=window.__heroBack&&window.__heroBack();   
     if(SL[cur]!=='hero')ht=setTimeout(()=>window.__resetHero&&__resetHero(),1300);
     if(SL[cur]!=='about')at=setTimeout(()=>window.__resetAbout&&__resetAbout(),1300);
   });
+})();
+
+/* owl eyes: the pupils look toward the mouse */
+(function(){
+  const owl=$('#owl');if(!owl)return;let raf=0,mx=0,my=0;
+  const look=()=>{raf=0;const r=owl.getBoundingClientRect();if(!r.width)return;
+    const cx=r.left+r.width*.5,cy=r.top+r.height*.26,dx=mx-cx,dy=my-cy,d=Math.hypot(dx,dy)||1,k=Math.min(1,d/260),max=r.width/360*7.5;
+    owl.style.setProperty('--px',(dx/d*k*max).toFixed(2)+'px');owl.style.setProperty('--py',(dy/d*k*max).toFixed(2)+'px')};
+  addEventListener('pointermove',e=>{mx=e.clientX;my=e.clientY;if(!raf)raf=requestAnimationFrame(look)},{passive:true});
 })();
 
 /* owl: hover = opens its wings, click = a movie clue appears */

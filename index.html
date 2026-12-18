@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Sameer Banstola — Portfolio</title>
+<title>Sameer Banstola — Portfolio (preview)</title>
+<meta name="claude:search" content="Preview of a personal portfolio website with full-screen slide navigation, a movie carousel, a project accordion and a treasure-chest contact section. Looks like a dark and light editorial developer portfolio.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,700;0,800;1,700&family=Noto+Serif+JP:wght@600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
@@ -14,13 +15,13 @@
 <div id="cur-ring"></div><div id="cur-dot"></div>
 
 <header id="top">
-  <a class="logo" href="#hero" aria-label="Home"><svg viewBox="0 0 100 100"><path d="M50 4 L92 96 H74 L66 76 H34 L26 96 H8 Z M42 60 H58 L50 36 Z" fill="#fff" fill-rule="evenodd"/></svg></a>
+  <a class="logo" href="#hero" aria-label="Home"><b>SB</b></a>
   <nav id="nav">
     <a href="#hero" class="on" data-i="n_home">Home</a><a href="#about" data-i="n_about">About</a><a href="#education" data-i="n_edu">Education</a><a href="#skill" data-i="n_skills">Skills</a>
     <a href="#work" data-i="n_projects">Projects</a><a href="#gallery" data-i="n_gallery">Hobbies</a>
   </nav>
   <div class="right">
-    <a class="cta" href="#contact"><span data-i="contact">Contact me</span> ↗</a>
+    <div class="ctaw" id="ctaw"><a class="cta" href="#contact"><span data-i="contact">Contact me</span> ↗</a><div class="cta-menu" id="ctaMenu"></div></div>
   </div>
 </header>
 
@@ -126,7 +127,7 @@
   </div>
   <div class="owl-wrap">
     <div class="owl-bubble" id="owlBubble" role="status"></div>
-    <button class="owl" id="owl" type="button" aria-label="Owl: click for a movie clue"><img class="o1" alt="" draggable="false" src="assets/images/owl.webp"><img class="o2" alt="" draggable="false" src="assets/images/owl-open.webp"></button>
+    <button class="owl" id="owl" type="button" aria-label="Owl: click for a movie clue"><img class="o1" alt="" draggable="false" src="assets/images/image-001.png"><img class="pp p1" alt="" draggable="false" style="left:36.389%;top:17.438%;width:11.389%" src="assets/images/image-002.png"><img class="pp p1" alt="" draggable="false" style="left:55.833%;top:17.438%;width:11.667%" src="assets/images/image-003.png"><img class="o2" alt="" draggable="false" src="assets/images/image-004.png"><img class="pp p2" alt="" draggable="false" style="left:35.556%;top:18.505%;width:11.667%" src="assets/images/image-005.png"><img class="pp p2" alt="" draggable="false" style="left:52.778%;top:18.505%;width:11.667%" src="assets/images/image-006.png"></button>
   </div>
 </section>
 
@@ -138,13 +139,14 @@
       <div class="ct-top ct-rv" style="--i:0"><span class="eyebrow">CONTACT</span><span class="ct-status"><i></i><span id="ctStatus"></span></span></div>
       <h2 class="ct-h"><span class="ln"><span>Let’s build</span></span><span class="ln"><span style="transition-delay:.12s">something <em class="grad">together.</em></span></span></h2>
       <p class="ct-sub ct-rv" style="--i:2" id="ctSub"></p>
-      <div class="cmp ct-rv" style="--i:3">
-        <div class="cmp-h">What would you like to talk about?</div>
+      <div class="cmp-flip ct-rv" style="--i:3"><div class="cmp-in"><div class="cmp">
+        <div class="cmp-h"><span>What would you like to talk about?</span><button type="button" class="flipbtn" data-flip aria-label="Flip to my business card">Business card ↻</button></div>
         <div class="cmp-chips" id="cmpChips"></div>
         <input id="cmpName" type="text" placeholder="Your name" autocomplete="off">
         <textarea id="cmpMsg" rows="2" placeholder="Write a few lines…"></textarea>
         <div class="cmp-act"><a class="cmp-send mag" id="cmpSend" href="#">Send message <span>↗</span></a><button class="cmp-copy mag" id="cmpCopy" type="button">Copy email</button></div>
       </div>
+<div class="bcard" id="bcard"></div></div></div>
     </div>
     <div class="ct-r ct-rv" style="--i:2">
       <i class="sp" style="left:8%;top:12%;--d:0s"></i><i class="sp" style="left:88%;top:20%;--d:1.2s"></i><i class="sp" style="left:16%;top:56%;--d:2.1s"></i><i class="sp" style="left:80%;top:62%;--d:.6s"></i><i class="sp" style="left:50%;top:6%;--d:1.8s"></i>
@@ -152,14 +154,15 @@
         <i class="rg"></i><i class="rg" style="animation-delay:2s"></i><i class="rg" style="animation-delay:4s"></i>
       <div class="loot-layer" id="loot"></div>
       <div class="chest" id="chest" role="button" tabindex="0" aria-label="Treasure chest: double-click to reveal my contacts">
-        <img class="cc" alt="" draggable="false" src="assets/images/chest-closed.png"><img class="co" alt="" draggable="false" src="assets/images/chest-open.png">
+        <img class="cc" alt="" draggable="false" src="assets/images/image-007.png"><img class="co" alt="" draggable="false" src="assets/images/image-008.png">
       </div>
     </div>
       <div class="hint" id="hint" hidden></div>
     </div>
   </div>
-  <div class="copy"><span>© 2026 Sameer Banstola — All rights reserved</span><a href="#hero">Back to top ↑</a><span>Built with React &amp; Tailwind CSS</span></div>
+  <div class="copy"><span><b class="cr" id="crMark">©</b> 2026 Sameer Banstola — All rights reserved</span><a href="#hero">Back to top ↑</a></div>
   </div>
+<button type="button" class="tbc-btn" id="tbcBtn" aria-label="Next page: continue to the end" title="Next page"><img class="tbc" alt="To be continued" draggable="false" src="assets/images/image-009.png"></button>
 </section>
 
 <!-- FINALE: my name -->
@@ -167,6 +170,7 @@
 
 <div id="pager"><div class="count"><b id="pn">01</b><span>/08</span><i></i></div><div id="dots" aria-label="Slides"></div></div>
 
+<div id="seal" aria-hidden="true"><img alt="" draggable="false" src="assets/images/image-010.png"></div>
 <div class="toast" id="toast" role="status"></div>
 <script src="js/script.js"></script>
 </body>

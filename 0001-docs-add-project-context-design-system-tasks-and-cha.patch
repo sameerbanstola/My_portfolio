@@ -1,0 +1,157 @@
+From f2818d9b4093b158d8cb63245e64ba685568bebd Mon Sep 17 00:00:00 2001
+From: Claude <claude@example.com>
+Date: Fri, 18 Dec 2026 00:58:25 +0000
+Subject: [PATCH] docs: add project context, design system, tasks and changelog
+
+---
+ CHANGELOG.md       |  9 +++++++++
+ DESIGN_SYSTEM.md   | 40 ++++++++++++++++++++++++++++++++++++++++
+ PROJECT_CONTEXT.md | 40 ++++++++++++++++++++++++++++++++++++++++
+ TASKS.md           | 25 +++++++++++++++++++++++++
+ 4 files changed, 114 insertions(+)
+ create mode 100644 CHANGELOG.md
+ create mode 100644 DESIGN_SYSTEM.md
+ create mode 100644 PROJECT_CONTEXT.md
+ create mode 100644 TASKS.md
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+new file mode 100644
+index 0000000..584567d
+--- /dev/null
++++ b/CHANGELOG.md
+@@ -0,0 +1,9 @@
++# Changelog
++
++## [Unreleased]
++### Added
++- PROJECT_CONTEXT.md, DESIGN_SYSTEM.md, TASKS.md, CHANGELOG.md documenting the existing architecture, design tokens and backlog. No code changed.
++
++## [0.1.0] – 2026-12-17
++### Added
++- Initial upload: 8-slide portfolio (HTML/CSS/JS), assets, README.
+diff --git a/DESIGN_SYSTEM.md b/DESIGN_SYSTEM.md
+new file mode 100644
+index 0000000..acd2729
+--- /dev/null
++++ b/DESIGN_SYSTEM.md
+@@ -0,0 +1,40 @@
++# Design System – extracted from css/style.css
++
++## Colour tokens (`:root`)
++| Token | Value | Use |
++| --- | --- | --- |
++| `--light` | `#f7f7f5` | Light slide background |
++| `--dark` | `#05050c` | Dark slide background |
++| `--ink` | `#0a0a0a` | Text on light slides |
++| `--mute` | `#9a9a9a` | Muted text |
++| `--blue` | `#2f4fe0` | Accent |
++| `--sky` | `#8fb4f5` | Secondary accent |
++
++## Typography
++- Body/headings: **Plus Jakarta Sans** (400/500/700/800, italic 700), fallback Helvetica Neue, Arial.
++- Mono labels: **JetBrains Mono**.
++- Japanese accent text on Home (kanji): **Noto Serif JP** 600.
++- Section titles `h2.t`: `clamp(36px,5vw,60px)`, weight 800, letter-spacing -0.03em.
++- Subtext `.sub`: 14px, line-height 1.6, grey `#8a8a8a`, max-width 420px.
++
++## Signature patterns
++- **Alternating slides:** `.light` and `.dark` sections.
++- **Gradient italic word:** every title ends with `<em class="grad">` (light: `#2f4fe0 → #59b7f0`; dark: `#7ea6ee → #c3d8ff`).
++- **Eyebrow labels:** small uppercase tag above titles (`.eyebrow`).
++- **Pill UI:** top nav is a dark rounded pill (`rgba(14,14,16,.94)`, blur); active link is white-on-black; CTA is a black pill that lifts 2px on hover.
++- **Cards** lift `translateY(-8px)` on hover.
++- **Layout:** `.fit` wrapper, padding `92px 7vw 36px`, content vertically centred.
++
++## Motion
++- Loader slides up after a logo grow animation; header items fade/slide in with staggered delays once `.go` is set.
++- Easing used throughout: `cubic-bezier(.2,.7,.2,1)` and `cubic-bezier(.65,0,.25,1)`.
++- Text reveals use blur + translate + opacity.
++- All heavy animation must have a `prefers-reduced-motion` fallback.
++
++## Responsive
++- Main breakpoint: `max-width: 820px` (sections stack to one column, decorative elements hidden).
++- Safe-area insets are respected for notched phones.
++- Custom cursor (`#cur-dot`, `#cur-ring`) only on `(hover:hover) and (pointer:fine)`.
++
++## Rules
++Do not change the palette, fonts, or slide-deck feel without a reason recorded in PROJECT_CONTEXT.md. New sections should reuse `.fit`, `h2.t`, `em.grad`, `.eyebrow`, `.sub`.
+diff --git a/PROJECT_CONTEXT.md b/PROJECT_CONTEXT.md
+new file mode 100644
+index 0000000..a921695
+--- /dev/null
++++ b/PROJECT_CONTEXT.md
+@@ -0,0 +1,40 @@
++# Project Context – Sameer Banstola Portfolio
++
++> Read this file first. Then read TASKS.md and DESIGN_SYSTEM.md before changing anything.
++
++## What this is
++A personal portfolio for Sameer Banstola (IT student, Pokhara, Nepal). Plain **HTML + CSS + vanilla JavaScript**. No framework, no build step, no dependencies. Fonts load from Google Fonts (Plus Jakarta Sans, JetBrains Mono, Noto Serif JP) with system fallbacks.
++
++## Repository layout
++```
++index.html      Structure of the 8 slides (static markup, filled in by JS)
++css/style.css   All styling, responsive rules, animations
++js/script.js    Content config (top of file) + all interactions
++assets/images/  Photos, movie posters, owl and chest images (webp/png/jpg)
++README.md       Run, deploy and edit instructions
++```
++
++## Architecture
++- **Slide deck, not a scrolling page.** Each `<section>` is `position:fixed` and fills the screen; only the one with class `on` is visible. Slide order lives in `SL` in `script.js`: `hero, about, education, skill, work, gallery, contact, finale` (8 slides; pager shows `/08`).
++- **Navigation:** mouse wheel, trackpad, touch swipe, arrow keys, pager dots, and the top nav pill. Features hook into slide changes with `onSlide(fn)` (`fn(currentIndex, previousIndex)`).
++- **Content is data.** Everything an owner edits is a constant at the top of `js/script.js`: `CONFIG`, `SKILL_GROUPS`, `SKILL_COLUMNS`, `EXPLORING`, `PROJECT_SETTINGS`, `PROJECTS`, `HOBBY` (movies and owl clues), `EDU`. The JS renders these into the empty containers in `index.html`.
++- **Image maps:** `SITE_IMG` and `POSTERS` map names to files in `assets/images/`.
++- **Scaling:** `fitSlides()` scales each `.fit` wrapper so content fits the viewport.
++- **Storage:** only `localStorage`, for projects added through the on-page "Add project" form. Wrapped in try/catch. Visitor-local, never shared.
++- **Contact:** a compose box that builds a `mailto:` link, plus a treasure chest (double-click / double-tap) that reveals social links.
++
++## Decisions to keep
++1. Stay framework-free and build-free so it deploys as-is on GitHub Pages (all paths relative).
++2. Keep content in the config block, not scattered in HTML.
++3. Keep the slide-deck interaction model and the existing visual identity (see DESIGN_SYSTEM.md).
++4. Respect `prefers-reduced-motion`; custom cursor is disabled on touch devices.
++5. Skills are honestly levelled (Beginner / Familiar / Practising). Keep wording honest.
++
++## Known issues
++See TASKS.md (pending section).
++
++## Working rules for contributors (human or AI)
++1. Read PROJECT_CONTEXT.md, TASKS.md, DESIGN_SYSTEM.md first.
++2. Inspect existing code before adding a feature; do not rewrite components unnecessarily.
++3. Work on a separate branch; merge only after checking for conflicts. Never overwrite someone else's unfinished work.
++4. After work, update TASKS.md, CHANGELOG.md, and this file if architecture or decisions changed. State which files you modified.
+diff --git a/TASKS.md b/TASKS.md
+new file mode 100644
+index 0000000..fb6fa1f
+--- /dev/null
++++ b/TASKS.md
+@@ -0,0 +1,25 @@
++# Tasks
++
++## Completed
++- [x] 8-slide portfolio built: Home, About, Education, Skills, Projects, Hobbies, Contact, Finale
++- [x] Responsive layouts and touch support
++- [x] Config-driven content block in `js/script.js`
++- [x] Project accordion with local "Add project" form
++- [x] Movie carousel with random pick and owl clues
++- [x] Treasure-chest contact section and mailto composer
++- [x] README with run/deploy/edit instructions
++- [x] Project docs added (this file, PROJECT_CONTEXT.md, DESIGN_SYSTEM.md, CHANGELOG.md)
++
++## Pending (priority order)
++- [ ] Replace placeholder owl clues in `HOBBY.clues` (need real quotes/clues from owner)
++- [ ] Set `PROJECT_SETTINGS.allowAdd` to `false` before publishing
++- [ ] Fix footer text: says "Built with React & Tailwind CSS", site is plain HTML/CSS/JS
++- [ ] Add `<meta name="description">`, Open Graph tags and a favicon to `index.html`
++- [ ] Remove `Sameer_Banstola_Portfolio_Project.zip` from the repo (duplicate of the source)
++- [ ] Replace the 4 template-style projects in `PROJECTS` with real work + `repo` links (need details from owner)
++- [ ] Align hero tagline ("Fullstack developer...") with the honest skill levels
++- [ ] Review accessibility: keyboard navigation, focus states, reduced motion on hero/slide transitions
++- [ ] Deploy to GitHub Pages and add the live URL to README
++
++## Blocked / needs owner input
++- Owl clues text, real project details, preferred hero tagline
+-- 
+2.43.0
+
